@@ -203,10 +203,10 @@ export default function Page() {
 
       {/* Footer */}
       <footer className="border-t border-border">
-        <div className="mx-auto max-w-6xl px-6 py-12">
-          <div className="flex flex-col gap-10 lg:flex-row lg:justify-between">
+        <div className="mx-auto max-w-6xl px-6 py-16">
+          <div className="flex flex-col gap-12 lg:gap-16 lg:flex-row lg:items-start lg:justify-between">
             {/* Logo and copyright */}
-            <div className="flex flex-col gap-4">
+            <div className="flex flex-col gap-4 flex-shrink-0">
               <Image
                 src="/adommo-logo.png"
                 alt="Adommo"
@@ -217,11 +217,11 @@ export default function Page() {
               <span className="text-sm text-muted-foreground">© 2025 Adommo LLC</span>
             </div>
 
-            {/* Office addresses */}
-            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:gap-16">
+            {/* Office addresses - centered column */}
+            <div className="grid grid-cols-2 gap-8 md:gap-16">
               {/* Bangladesh Office */}
-              <div className="flex flex-col gap-2">
-                <h3 className="text-sm font-semibold">Bangladesh Office</h3>
+              <div className="flex flex-col gap-3">
+                <h3 className="text-sm font-semibold text-foreground">Bangladesh Office</h3>
                 <address className="flex flex-col gap-1 text-sm not-italic text-muted-foreground">
                   <span>Level# 3, House# 21/A</span>
                   <span>Purana Paltan</span>
@@ -236,8 +236,8 @@ export default function Page() {
               </div>
 
               {/* USA Office */}
-              <div className="flex flex-col gap-2">
-                <h3 className="text-sm font-semibold">USA Office</h3>
+              <div className="flex flex-col gap-3">
+                <h3 className="text-sm font-semibold text-foreground">USA Office</h3>
                 <address className="flex flex-col gap-1 text-sm not-italic text-muted-foreground">
                   <span>30 N Gould St, Ste R</span>
                   <span>Sheridan, WY 82801</span>
@@ -252,8 +252,8 @@ export default function Page() {
             </div>
 
             {/* Contact */}
-            <div className="flex flex-col gap-2">
-              <h3 className="text-sm font-semibold">Contact</h3>
+            <div className="flex flex-col gap-3 flex-shrink-0">
+              <h3 className="text-sm font-semibold text-foreground">Contact</h3>
               <Link
                 href="mailto:info@adommo.com"
                 className="text-sm text-muted-foreground transition-colors hover:text-primary"
